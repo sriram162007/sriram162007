@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Sri Ram — AI Engineer | AI Automation Builder" width="100%"/>
+  <img src="https://raw.githubusercontent.com/sriram162007/sriram162007/main/assets/banner.svg" alt="Sri Ram — AI Engineer | AI Automation Builder" width="100%"/>
 </p>
 
 <p align="center">
@@ -134,11 +134,12 @@ Location-tagged QR code ticketing and grievance tracking platform with real-time
 
 ## 📂 Featured Repositories
 
-<p align="center">
-  <a href="https://github.com/sriram162007/AI-Powered-Career-Development-Platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sriram162007&repo=AI-Powered-Career-Development-Platform&theme=tokyonight&hide_border=true&description_lines_count=2" alt="AI-Powered-Career-Development-Platform"/></a>
-  <a href="https://github.com/sriram162007/Qr-resolution"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sriram162007&repo=Qr-resolution&theme=tokyonight&hide_border=true&description_lines_count=2" alt="Qr-resolution"/></a>
-  <a href="https://github.com/sriram162007/sriram.github.io"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sriram162007&repo=sriram.github.io&theme=tokyonight&hide_border=true&description_lines_count=2" alt="Portfolio"/></a>
-</p>
+| Repository | Tech Stack | Highlights |
+|---|---|---|
+| 🎓 [**AI-Powered-Career-Development-Platform**](https://github.com/sriram162007/AI-Powered-Career-Development-Platform) | `React 19` `TypeScript` `Gemini AI` `Firebase` | Resume ATS analysis, career roadmaps, and mock interview practice |
+| 🔍 [**Qr-resolution**](https://github.com/sriram162007/Qr-resolution) | `React` `TypeScript` `Firebase` `Twilio` | QR-based incident reporting, real-time ticket tracking & WhatsApp alerts |
+| 🌐 [**sriram.github.io**](https://github.com/sriram162007/sriram.github.io) | `React` `JavaScript` `Tailwind CSS` | Personal portfolio showcasing projects, experiments, and tech stack |
+
 <p align="center">Explore more: <a href="https://github.com/sriram162007?tab=repositories">all repositories →</a></p>
 
 ---
@@ -146,11 +147,8 @@ Location-tagged QR code ticketing and grievance tracking platform with real-time
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sriram162007&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sriram162007&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sriram162007&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img src="https://github-stats-alpha.vercel.app/api?username=sriram162007&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=sriram162007&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165"/>
 </p>
 
 ---
