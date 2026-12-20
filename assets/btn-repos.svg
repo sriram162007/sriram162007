@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="38" viewBox="0 0 156 38" role="img" aria-label="Repositories">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1325"/><stop offset="100%" stop-color="#110C22"/>
+    </linearGradient>
+    <linearGradient id="bd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.6"/><stop offset="100%" stop-color="#00F2FE" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="154.4" height="36.4" rx="8" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.2"/>
+  <g transform="translate(25, 19)" fill="none" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round">
+    <circle cx="-4" cy="-4.5" r="2"/><circle cx="4" cy="-4.5" r="2"/><circle cx="0" cy="5" r="2"/>
+    <path d="M-4 -2.5 V0.5 C-4 2 -1 2 0 3"/><path d="M4 -2.5 V0.5 C4 2 1 2 0 3"/>
+  </g>
+  <text x="39" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">Repositories</text>
+</svg>

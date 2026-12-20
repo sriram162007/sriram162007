@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="38" viewBox="0 0 152 38" role="img" aria-label="My Portfolio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1325"/><stop offset="100%" stop-color="#110C22"/>
+    </linearGradient>
+    <linearGradient id="bd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F2FE" stop-opacity="0.6"/><stop offset="100%" stop-color="#6366F1" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="150.4" height="36.4" rx="8" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.2"/>
+  <g transform="translate(22, 19)" stroke="#00F2FE" stroke-width="1.45" fill="none">
+    <circle r="7"/><ellipse rx="3.2" ry="7"/><line x1="-7" y1="0" x2="7" y2="0"/>
+  </g>
+  <text x="38" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">Portfolio</text>
+</svg>
